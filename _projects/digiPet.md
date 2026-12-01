@@ -8,7 +8,8 @@ category: Design&UserStudy
 #related_publications: true
 ---
 
-Designed a virtual pet game inspired by the Tamagotchi retro game concept to provide a user experience like relaxation, emotional connection, and virtual character simulation.
+Designed a virtual pet game inspired by the Tamagotchi retro concept to provide a user experience that offers relaxation, emotional connection, and virtual character simulation.
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/project_images/digipet/bs01.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
@@ -24,7 +25,10 @@ Designed a virtual pet game inspired by the Tamagotchi retro game concept to pro
     Brainstroming Concepts
 </div>
 
-We started our project by first conducting an initial user study to draw potential game features, then developed persona to draw game user audiance and prioritize features, then developed an wireframing. After than developed a Hi-Fi prototype and conducted a User Experience study, based on the study data made changes to the games elements.
+We started our project by conducting an initial user study to identify potential game features, then developed personas to define the target audience and prioritize features and then created a wireframe. After that, we developed a Hi-Fi prototype and conducted a User Experience study; based on the study data, we made changes to the game's elements.
+
+**My contribution:** I was in charge of designing the user study protocol specifically along with contributing to other areas.
+
 
 <div class="row">
     <div class="col-sm mt-6 mt-md-0">

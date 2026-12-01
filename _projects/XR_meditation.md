@@ -20,10 +20,12 @@ category: Design&UserStudy
     </div>
 </div>
 <div class="caption">
-    XR System Meditation Game
+    XR Meditation
 </div>
 
-I led a team of five members to investigate the usability and user experience of a XR meditatin system. The project was at in its development phase in the [OASIS](https://www.oulu.fi/en/university/faculties-and-units/faculty-information-technology-and-electrical-engineering/oulu-advanced-research-service-and-information-systems) research unit at the University of Oulu, Juho Mattila was our project customer. The XR system has two major component, VR-based meditation system build on Meta Quest 3 headset, and a android based companion app, that connects with Muse EEG headband, and collects data while player is doing meditation. 
+I led a five-member team to investigate the usability and user experience of an XR meditation system. The project was in its early development phase in the [OASIS](https://www.oulu.fi/en/university/faculties-and-units/faculty-information-technology-and-electrical-engineering/oulu-advanced-research-service-and-information-systems) research unit at the University of Oulu; Juho Mattila was our project customer. The XR system has two major components: a VR-based meditation system built on a Meta Quest 3 headset, and an Android-based companion app that connects to a Muse EEG headband and collects data while the player meditates.
+
+ 
 
 
 <div class="row justify-content-sm-center">
@@ -38,7 +40,11 @@ I led a team of five members to investigate the usability and user experience of
     Companion App
 </div>
 
-In the project, we conducted the expert evaluation, then searched & selected appropriate usability methods from the literature for the VR-based system using VRSUQ (Virtual Reality System Usability Questionnaire) and for the mobile app using SUS (System Usability Survey). After that, we designed a testing method for the usability, user experience evaluation and data collection all the same time. Based on the analyzed data, we later recommendations were draw recommendation for future improvements from physical to in-game usability and user experience.
+In the project, we conducted the expert evaluation, then searched & selected appropriate usability methods from the literature for the VR-based system using VRSUQ (Virtual Reality System Usability Questionnaire) and for the mobile app using SUS (System Usability Survey). After that, we designed a testing method to evaluate usability and user experience and collect data simultaneously. Based on the analyzed data, we later drew recommendations for future improvements to both physical and in-game usability and user experience.
+
+**My Contribution:**
+As the team leader, managed communication with the customer, course teachers, and another team for resource sharing. Managed all study participants except one. With the team, acted as both a user study moderator and technical help.
+
 
 <hr>
 
