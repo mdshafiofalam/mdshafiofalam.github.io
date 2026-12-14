@@ -20,7 +20,7 @@ For my MS thesis, I conducted a qualitative, exploratory study with residents of
 
 ***
 
-### Undergraduate Students' Knowledge on AI Sustainability in Low-resource Environment
+### Undergraduate Computer Scinece Students' Knowledge on AI Sustainability in Low-resource Environment
 
 In this project, I have collaborated with researchers from Bangladesh. Here, we conducted a qualitative study of Computer Science students' knowledge, perceptions, and practices regarding AI sustainability concepts. We unpacked their learning methods related to AI and sustainability concepts; then we advocated for inclusion of sustainability concepts in the AI courses’ classroom and made suggestions for curriculum modifications based on students' practices and expectations.
 
